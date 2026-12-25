@@ -1,27 +1,23 @@
-# Saraykent web sitesi taslağı
+# Saraykent web sitesi
 
-## Önizleme
-`index.html` dosyasını tarayıcıda açın.
+Bu klasör Cloudflare Pages üzerinde yayınlanabilecek statik web sitesi dosyalarını içerir.
 
-## Doktor fotoğraflarını ekleme
-Hekim fotoğraflarını şu dosya adlarıyla ekleyin:
-- `assets/doctors/dt-mertcan-yilmaz.jpg`
-- `assets/doctors/dt-aleyna-yumusak.jpg`
+## GitHub'da güncelleme
+1. ZIP dosyasını bilgisayarınıza indirin ve ayıklayın.
+2. GitHub'daki `saraykent-web` deposunu açın.
+3. `Add file` > `Upload files` seçin.
+4. Bu klasördeki `index.html`, `styles.css`, `script.js` ve `README.md` dosyalarını yükleyin.
+5. Aynı isimli eski dosyaların üzerine yazılmasını onaylayın ve `Commit changes` seçin.
+6. Cloudflare Pages GitHub bağlantısı kuruluysa yeni sürüm otomatik yayınlanır.
 
-Fotoğraf eklendiğinde boş fotoğraf alanı otomatik olarak gerçek fotoğrafla değişir. Fotoğraflar tercihen dikey, yüksek çözünürlüklü ve web için optimize edilmiş olsun.
+## Fotoğraflar
+Tasarım, gerçek klinik fotoğrafları eklenmeye hazır alanlar içerir. Google Maps fotoğraflarını izinsiz indirip kopyalamak yerine Google işletme profiline bağlantı verildi. Klinik tarafından kullanım hakkı bulunan orijinal fotoğraflar sağlandığında hero, klinik ve hekim fotoğraf alanlarına yerleştirilebilir.
 
-## Klinik fotoğraflarını ekleme
-- `assets/clinic/hero-clinic.jpg` (ana görsel)
-- `assets/clinic/about-clinic.jpg` (hakkımızda görseli)
-- `assets/clinic/gallery-1.jpg`
-- `assets/clinic/gallery-2.jpg`
-- `assets/clinic/gallery-3.jpg`
+## Doğrulanması gereken bilgiler
+- Telefon: 0850 811 62 76
+- Adres: Saraycık Mahallesi, Uluç Ali Paşa Bulvarı No: 76/E, Sincan / Ankara
+- E-posta: saraykentdis@gmail.com
+- Saatler: Pazartesi-Cumartesi 09.00-19.00 (yayın öncesi klinikle teyit edin)
+- Hekim adları önceki klinik talebinizde verilen Dt. Mertcan Yılmaz ve Dt. Aleyna Yumuşak olarak yerleştirildi. Ünvan, görev ve özgeçmiş bilgileri klinikçe doğrulanmalıdır.
 
-## Yayına almadan önce mutlaka tamamlayın
-`index.html` içinde iletişim bölümündeki adres, telefon ve çalışma saatleri yer tutucularını doğru bilgilerle değiştirin. Klinik logosunu da istenen marka dosyasıyla değiştirin. Google Haritalar arama bağlantısı taslak amaçlıdır; doğru işletme kaydıyla doğrulayın.
-
-## Önemli
-Bu paket statik tanıtım sitesi taslağıdır. Randevu formu veya hasta veri tabanı içermez. Google yorumları kopyalanmamıştır; ziyaretçiye Google Haritalar'daki güncel yorumları açan bağlantı sunulur. Fotoğraf ve metinleri yayınlamadan önce kullanım izinlerini ve sağlık tanıtım mevzuatını kontrol edin.
-
-## Ücretsiz yayınlama
-GitHub deposuna yükleyip Cloudflare Pages ile ücretsiz yayınlayabilirsiniz. Cloudflare Pages dokümantasyonu: https://developers.cloudflare.com/pages/
+Google yorum metinleri sitede kopyalanmamıştır; ziyaretçiler doğrudan Google işletme profiline yönlendirilir. Yayın öncesi Türkiye'deki sağlık hizmetleri tanıtım ve bilgilendirme kurallarına uygunluk ayrıca kontrol edilmelidir.
